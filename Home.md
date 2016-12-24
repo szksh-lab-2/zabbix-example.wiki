@@ -1,1 +1,1 @@
-* [Ubuntu 16.04にZabbixをインストール](install-ubuntu-xenial)
+* [Docker Composeでzabbixを試す](docker-compose)
