@@ -35,4 +35,11 @@ services:
 $ docker-compose up -d
 ```
 
-http://locahost:10000 にアクセス
+http://locahost:10000
+
+にアクセス
+
+* username: Admin
+* password: zabbix
+
+でログイン
